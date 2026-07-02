@@ -1,0 +1,3 @@
+password: Z9gepiDTXeauRVYa
+
+mongodb+srv://youssefffadel555_db_user:Z9gepiDTXeauRVYa@cluster0.qf1n69a.mongodb.net/?appName=Cluster0
